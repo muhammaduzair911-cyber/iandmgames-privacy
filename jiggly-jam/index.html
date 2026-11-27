@@ -11,36 +11,85 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:20px;margin-top:28px}
 </style>
 </head>
 <body>
+<main>
 <h1>Jiggly Jam Privacy Policy</h1>
-<p class="note">Last updated: 8 November 2026. Published by I&amp;M Games.</p>
+<p class="note">Last updated <time datetime="2026-11-27">27 November 2026</time>. Published by I&amp;M Games.</p>
+<p>I&amp;M Games develops Jiggly Jam (com.iandmgames.jigglyjam), a puzzle game for Android. This policy covers version 0.1.3 of the game.</p>
 
-<p>Jiggly Jam is a puzzle game for Android. This page explains what the game does with information. The short version: the version covered here collects no personal information and sends nothing off your phone.</p>
+<h2>The short version</h2>
+<p>Jiggly Jam has no player account. Your save is stored on your device and Android cloud backup is disabled for the game. The game uses Google AdMob for ads, Firebase Analytics for usage statistics, Firebase Crashlytics for crash reports and Google Play for purchases and updates. Ad requests, analytics and crash reporting follow the game's launch-time consent check.</p>
 
-<h2>What we collect</h2>
-<p>Nothing. The game does not ask you to sign in, does not ask for your name, email, age or location, and does not access your contacts, photos, camera or microphone.</p>
+<h2>Gameplay progress and device storage</h2>
+<p>Your level stars, helpers, chest progress, Daily streak, Endless best score, settings and privacy choices are stored in the app's private storage on your device. We do not run a server that stores your gameplay save. When analytics is enabled, the game sends some gameplay results to Firebase as described below.</p>
+<p>Android cloud backup is disabled for Jiggly Jam. Uninstalling the game or clearing its storage removes the local save. On some Android devices, a direct device-to-device transfer during phone setup can copy the save. To recover the Remove Ads purchase, use <strong>Settings &gt; Restore Remove Ads</strong> with the Google Play account that bought it. Consumed helper packs cannot be restored.</p>
+<p>When you update from version 0.1.2 to 0.1.3, the game resets your level stars and chest progress once because the campaign levels changed. The reset keeps your helpers, purchases, settings, Daily streak and Endless best score.</p>
 
-<h2>What stays on your phone</h2>
-<p>The game saves your progress (levels finished, stars, helpers), your settings (sound, music, vibration, reduced motion, high-contrast symbols) and small game states, such as when your daily gift was last claimed. This is stored only on your device. We cannot see it. If you uninstall the game or clear its data, it is deleted.</p>
+<h2>Advertising</h2>
+<p>Jiggly Jam uses Google AdMob. Ads may be requested from Google AdMob, AppLovin, Unity Ads and Meta Audience Network through AdMob mediation. The partner SDKs are included in the game and may initialize even when their network does not supply an ad.</p>
+<p>Google's Mobile Ads SDK collects and shares information such as IP address, app interactions, diagnostics and identifiers such as the Android advertising ID and app-set ID. An IP address may be used to estimate your general location. Ad networks and their measurement partners may collect, use and share information to show and measure ads and prevent fraud. The networks' privacy policies explain their practices.</p>
+<ul>
+<li><a href="https://policies.google.com/privacy">Google AdMob privacy policy</a></li>
+<li><a href="https://legal.applovin.com/privacy/">AppLovin privacy policy</a></li>
+<li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Ads privacy policy</a></li>
+<li><a href="https://www.facebook.com/privacy/policy/">Meta Audience Network privacy policy</a></li>
+</ul>
+<p>Full-screen ads may appear after some campaign level wins. Optional rewarded videos can provide a hint or an extra dock slot. Remove Ads stops the full-screen ads. Optional rewarded videos remain available.</p>
+<p>The game requests non-personalized ads from Google unless your consent choices allow it to request personalized ads. Mediation partners handle privacy signals under their own policies.</p>
 
-<h2>Permissions</h2>
-<p>The game asks for the Vibrate permission only, to give small buzzes when you play (you can switch this off in Settings). It does not have internet permission in this version.</p>
+<h2>Purchases and Restore</h2>
+<p>Google Play processes the one-time Remove Ads purchase and consumable helper packs. The game connects to Google Play Billing using Unity In-App Purchasing 5.0.4. Google Play handles payment details. The game uses the product, purchase status and purchase token to deliver what you bought. Its on-device purchase ledger stores a hash of the token to recognize purchases already processed. We do not run a separate purchase validation server.</p>
+<p>Google Play keeps your Remove Ads entitlement so you can restore it after reinstalling the game with the same Google Play account. Google Play and Unity describe their data practices in their privacy policies.</p>
+<ul>
+<li><a href="https://policies.google.com/privacy">Google Play privacy policy</a></li>
+<li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a></li>
+</ul>
 
-<h2>Ads, purchases and analytics</h2>
-<p>This version has no ads, no in-app purchases, no analytics and no crash reporting. If a later version adds any of these, we will update this policy before that version is released, and say what is collected, why, and how to choose. Ads in a later version will follow the Google Play Families policy, and will be child-safe where players are children.</p>
+<h2>Analytics</h2>
+<p>When the consent check allows it, Jiggly Jam uses Firebase Analytics to understand how people play and whether the game, ads, purchases and update prompts work. The game sends the following events to Firebase. These events contain no name, email, player account ID or text entered by a player.</p>
+<ul>
+<li><code>level_start</code> records the level and game mode.</li>
+<li><code>level_win</code> records the level, mode, taps, stars earned, target taps, hints used and extra dock slots granted.</li>
+<li><code>level_lose</code> records the level, mode, reason for the loss, taps and extra dock slots granted.</li>
+<li><code>daily_win</code> records stars and taps. <code>endless_end</code> records the final score.</li>
+<li><code>rewarded_offered</code>, <code>rewarded_started</code>, <code>rewarded_completed</code> and <code>rewarded_granted</code> record whether the video was for a hint or an extra dock slot. <code>interstitial_shown</code> records the level where a full-screen ad was shown.</li>
+<li><code>purchase</code> records the Google Play product ID. <code>update_prompt</code> records the action selected on the update prompt.</li>
+</ul>
+<p>Firebase Analytics can also collect an app-instance identifier, session and engagement information, app and device information, approximate region and automatic purchase events. The game disables Firebase Analytics collection of the Android advertising ID and turns off Firebase ad-personalization signals. Google's Firebase privacy information describes its data practices.</p>
+<ul>
+<li><a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></li>
+</ul>
+
+<h2>Crash reports</h2>
+<p>Jiggly Jam uses Firebase Crashlytics to identify and fix crashes. Reports can include technical details such as a stack trace, the app version, device and Android versions, installation and session identifiers and recent analytics events.</p>
+<p>Automatic crash reporting starts off each time the game starts. It switches on as soon as the check returns that consent is not required. In the European Economic Area, the United Kingdom and Switzerland, it switches on only after the check confirms you've agreed to device storage and access and to measuring content performance.</p>
+<p>If you withdraw that consent, the change to crash reporting takes effect the next time the game starts. A crash in the current session may still be reported. Crashlytics may store a report on your device while automatic reporting is off and may send it if you allow crash reporting later.</p>
+
+<h2>App updates and the consent check</h2>
+<p>The game uses Google Play In-App Updates to check whether an update is available. Google Play can use information about the device, installed app version and app modules for that check. At launch, the game refreshes your consent status through Google's User Messaging Platform (UMP). Google's consent service can store your choices in the app's local storage using the IAB Transparency and Consent Framework.</p>
+
+<h2>Your privacy choices</h2>
+<p>At launch, the game waits for a current consent check before requesting ads or enabling Firebase Analytics and Crashlytics. If the check fails or times out, those features stay off until the game receives a current answer that allows them. The game can retry the check once when the connection returns.</p>
+<p>Where a consent message is required, the game asks Google to show it as needed. If you decline consent to store and read information on your device, the game does not request ads or enable Firebase Analytics or Crashlytics. You can still play. Firebase Analytics and Crashlytics also need consent to measure content performance. The game requests personalized ads from Google only with consent to create an ad profile and use it to select personalized ads. If you close a required consent message without giving an answer, those features stay off.</p>
+<p>Where Google's service says that consent is not required, the game enables Firebase Analytics and Crashlytics and can request non-personalized ads from Google. When <strong>Settings &gt; Privacy choices</strong> is available, you can use it to review or change your choices. You can reset or delete your advertising ID in Android's ad settings. U.S. residents can use Android's ad settings and contact us at the address below about privacy requests.</p>
 
 <h2>Children</h2>
-<p>The game is made to be friendly for the whole family. Because it collects no personal information, it does not collect personal information from children.</p>
+<p>Jiggly Jam is intended for players aged 13 and over. The game is not directed at children under 13. If you believe a child under 13 has provided personal information through the game, contact us at the address below.</p>
 
-<h2>Sharing</h2>
-<p>We do not share, sell or send any information to anyone, because we do not collect any.</p>
+<h2>Data retention and deletion</h2>
+<p>You can remove the on-device save by clearing the app's storage or uninstalling it. Google keeps Firebase Analytics data according to the project's retention settings. Google says it keeps Crashlytics stack traces, extracted minidump data and associated identifiers for 90 days before beginning to remove them from its systems. Ad networks and Google Play retain data under their own policies.</p>
+<p>When the game confirms analytics is no longer allowed after it was previously allowed, it resets the Firebase Analytics app-instance ID on the device. Withdrawing consent or uninstalling the game does not delete data already sent to service providers. Jiggly Jam has no player account that lets us look up game records by email address.</p>
 
-<h2>Your choices</h2>
-<p>You can delete everything the game has stored by clearing the app's storage in Android Settings or by uninstalling it.</p>
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have rights to access, correct or delete personal data, object to or restrict its use, withdraw consent or complain to a data protection authority. Contact us about requests concerning Jiggly Jam. The linked providers' policies explain how to make requests about data they control.</p>
 
-<h2>Changes</h2>
-<p>If this policy changes we will change the date above. Material changes will be shown in the game's store page and release notes.</p>
+<h2>Permissions</h2>
+<p>The game and its SDKs use Android permissions for internet and network access, the advertising ID, Google Play Billing, vibration and keeping the device awake for background tasks. The build also includes an internal receiver permission for the app. It does not request access to device location, the camera, microphone, contacts, phone state or files in shared storage.</p>
+
+<h2>Changes to this policy</h2>
+<p>If our data practices change, we will update this policy and the date shown above.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy: iandmgames.studio@gmail.com</p>
+<p>For questions about Jiggly Jam or this policy, email <a href="mailto:iandmgames.studio@gmail.com">iandmgames.studio@gmail.com</a>.</p>
+</main>
 </body>
 </html>
