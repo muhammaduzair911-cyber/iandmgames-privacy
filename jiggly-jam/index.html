@@ -13,8 +13,8 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:20px;margin-top:28px}
 <body>
 <main>
 <h1>Jiggly Jam Privacy Policy</h1>
-<p class="note">Last updated <time datetime="2026-11-27">27 November 2026</time>. Published by I&amp;M Games.</p>
-<p>I&amp;M Games develops Jiggly Jam (com.iandmgames.jigglyjam), a puzzle game for Android. This policy covers version 0.1.3 of the game.</p>
+<p class="note">Last updated <time datetime="2026-12-31">31 December 2026</time>. Published by I&amp;M Games.</p>
+<p>I&amp;M Games develops Jiggly Jam (com.iandmgames.jigglyjam), a puzzle game for Android. This policy covers version 1.0.3 of the game.</p>
 
 <h2>The short version</h2>
 <p>Jiggly Jam has no player account. Your save is stored on your device and Android cloud backup is disabled for the game. The game uses Google AdMob for ads, Firebase Analytics for usage statistics, Firebase Crashlytics for crash reports and Google Play for purchases and updates. Ad requests, analytics and crash reporting follow the game's launch-time consent check.</p>
@@ -34,7 +34,7 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:20px;margin-top:28px}
 <li><a href="https://www.facebook.com/privacy/policy/">Meta Audience Network privacy policy</a></li>
 </ul>
 <p>Full-screen ads may appear after some campaign level wins. Optional rewarded videos can provide a hint or an extra dock slot. Remove Ads stops the full-screen ads. Optional rewarded videos remain available.</p>
-<p>The game requests non-personalized ads from Google unless your consent choices allow it to request personalized ads. Mediation partners handle privacy signals under their own policies.</p>
+<p>Where a consent message is required, the game requests personalized ads from Google only if your choices allow it. Where consent is not required, the game requests personalized ads, unless Google's consent service says a privacy choices option must be offered to you (for example in some U.S. states); there it requests non-personalized ads. Mediation partners handle privacy signals under their own policies.</p>
 
 <h2>Purchases and Restore</h2>
 <p>Google Play processes the one-time Remove Ads purchase and consumable helper packs. The game connects to Google Play Billing using Unity In-App Purchasing 5.0.4. Google Play handles payment details. The game uses the product, purchase status and purchase token to deliver what you bought. Its on-device purchase ledger stores a hash of the token to recognize purchases already processed. We do not run a separate purchase validation server.</p>
@@ -53,11 +53,21 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:20px;margin-top:28px}
 <li><code>daily_win</code> records stars and taps. <code>endless_end</code> records the final score.</li>
 <li><code>rewarded_offered</code>, <code>rewarded_started</code>, <code>rewarded_completed</code> and <code>rewarded_granted</code> record whether the video was for a hint or an extra dock slot. <code>interstitial_shown</code> records the level where a full-screen ad was shown.</li>
 <li><code>purchase</code> records the Google Play product ID. <code>update_prompt</code> records the action selected on the update prompt.</li>
+<li><code>ad_outcome</code> records the ad type and whether it was shown, completed, dismissed, unavailable or failed. <code>ad_paid</code> records the ad type, the value of the impression and its currency.</li>
+<li><code>rating_prompt_requested</code>, <code>share_prompt_shown</code>, <code>share_prompt_tapped</code>, <code>reminder_enabled</code> and <code>reminder_opened</code> record that the action happened.</li>
+<li><code>level_start</code> also records when a saved Endless run is resumed.</li>
 </ul>
 <p>Firebase Analytics can also collect an app-instance identifier, session and engagement information, app and device information, approximate region and automatic purchase events. The game disables Firebase Analytics collection of the Android advertising ID and turns off Firebase ad-personalization signals. Google's Firebase privacy information describes its data practices.</p>
 <ul>
 <li><a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></li>
 </ul>
+
+<h2>Remote settings</h2>
+<p>When analytics is allowed, the game uses Firebase Remote Config to check whether full-screen ads, Daily reminders and the rating request should stay switched on. Firebase uses an installation identifier and app and device information to deliver these settings.</p>
+
+<h2>Daily reminders and rating requests</h2>
+<p>The game can remind you about the Daily puzzle with a notification on your device. It needs your permission to send notifications, and you can turn reminders off in Settings. The reminder time and settings stay on your device.</p>
+<p>The game may ask Google Play to show its rating window. Google Play handles any rating or review you write.</p>
 
 <h2>Crash reports</h2>
 <p>Jiggly Jam uses Firebase Crashlytics to identify and fix crashes. Reports can include technical details such as a stack trace, the app version, device and Android versions, installation and session identifiers and recent analytics events.</p>
@@ -70,7 +80,7 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:20px;margin-top:28px}
 <h2>Your privacy choices</h2>
 <p>At launch, the game waits for a current consent check before requesting ads or enabling Firebase Analytics and Crashlytics. If the check fails or times out, those features stay off until the game receives a current answer that allows them. The game can retry the check once when the connection returns.</p>
 <p>Where a consent message is required, the game asks Google to show it as needed. If you decline consent to store and read information on your device, the game does not request ads or enable Firebase Analytics or Crashlytics. You can still play. Firebase Analytics and Crashlytics also need consent to measure content performance. The game requests personalized ads from Google only with consent to create an ad profile and use it to select personalized ads. If you close a required consent message without giving an answer, those features stay off.</p>
-<p>Where Google's service says that consent is not required, the game enables Firebase Analytics and Crashlytics and can request non-personalized ads from Google. When <strong>Settings &gt; Privacy choices</strong> is available, you can use it to review or change your choices. You can reset or delete your advertising ID in Android's ad settings. U.S. residents can use Android's ad settings and contact us at the address below about privacy requests.</p>
+<p>Where Google's service says that consent is not required, the game enables Firebase Analytics and Crashlytics and requests personalized ads from Google. If a privacy choices option is required where you are, it requests non-personalized ads instead. When <strong>Settings &gt; Privacy choices</strong> is available, you can use it to review or change your choices. You can reset or delete your advertising ID in Android's ad settings. U.S. residents can use Android's ad settings and contact us at the address below about privacy requests.</p>
 
 <h2>Children</h2>
 <p>Jiggly Jam is intended for players aged 13 and over. The game is not directed at children under 13. If you believe a child under 13 has provided personal information through the game, contact us at the address below.</p>
@@ -83,7 +93,7 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:20px;margin-top:28px}
 <p>Depending on where you live, you may have rights to access, correct or delete personal data, object to or restrict its use, withdraw consent or complain to a data protection authority. Contact us about requests concerning Jiggly Jam. The linked providers' policies explain how to make requests about data they control.</p>
 
 <h2>Permissions</h2>
-<p>The game and its SDKs use Android permissions for internet and network access, the advertising ID, Google Play Billing, vibration and keeping the device awake for background tasks. The build also includes an internal receiver permission for the app. It does not request access to device location, the camera, microphone, contacts, phone state or files in shared storage.</p>
+<p>The game and its SDKs use Android permissions for internet and network access, the advertising ID, Google Play Billing, vibration, notifications, restoring reminders after a restart and keeping the device awake for background tasks. The build also includes an internal receiver permission for the app. It does not request access to device location, the camera, microphone, contacts, phone state or files in shared storage.</p>
 
 <h2>Changes to this policy</h2>
 <p>If our data practices change, we will update this policy and the date shown above.</p>
